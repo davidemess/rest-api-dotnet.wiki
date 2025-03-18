@@ -13,7 +13,7 @@
 * GET /movies/1
 * GET /movies/1/ratings
 * GET /ratings/me 
-(for your own rating)
+<BR> (for your own rating)
 
 If you want to rate a movie:
 
