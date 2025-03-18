@@ -1,4 +1,4 @@
-### HTTP Verbs are meaningful:
+### HTTP Verbs are meaningful
 * POST: Create
 * GET: Retrieve
 * PUT: Complete update of the resource
@@ -7,7 +7,7 @@
 
 ***
 
-Corret routing example:
+### Corret routing example
 * GET /movies
 <BR> (is important to use plural names)
 * GET /movies/1
