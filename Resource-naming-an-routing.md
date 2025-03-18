@@ -7,7 +7,7 @@
 
 ***
 
-### Corret routing example
+### Corret routing examples
 * GET /movies
 <BR> (is important to use plural names)
 * GET /movies/1
